@@ -4,5 +4,11 @@ const btnAumentar = document.getElementById("btn-aumentar");
 
 btnAumentar.addEventListener("click", () => {
     contador++;
+    spanNumero.innerText = contador;  
+});
+const btnReset = document.getElementByld("btn-reset");
+
+btnReset.addEventListener("click", () => {
+    contador = 0;
     spanNumero.innerText = contador;
 });
