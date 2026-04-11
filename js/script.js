@@ -6,7 +6,9 @@ btnAumentar.addEventListener("click", () => {
     contador++;
     spanNumero.innerText = contador;  
 });
-const btnReset = document.getElementByld("btn-reset");
+
+const btnReset = document.getElementById('btn-reset');
+
 
 btnReset.addEventListener("click", () => {
     contador = 0;
